@@ -79,7 +79,10 @@ def special_events(entry: dict, entries: list[dict]) -> list[str]:
         events.append("法王如意宝诞辰纪念日")
     if month == 6 and day in {1, 2, 3}:
         events.append("地藏法会")
-    if month == 9 and day is not None and 15 <= day <= 22:
+    date = entry.get("date", "")
+    if "2026-10-27" <= date <= "2026-11-02":
+        events.append("极乐法会")
+    elif not date.startswith("2026-") and month == 9 and day is not None and 15 <= day <= 22:
         events.append("极乐法会")
     if (month == 6 and day is not None and day >= 4) or (month == 7 and day is not None and day < 4):
         events.append("大藏经法会")
