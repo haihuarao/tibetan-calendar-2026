@@ -1,0 +1,4954 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tibetan IOS Calendar Internal//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 藏历火羊年_v2
+X-WR-CALDESC:2027 藏历火羊年（算法生成，包含 🐟、法会与
+ 荟供日；年度择日文字待校对）
+X-WR-TIMEZONE:Asia/Shanghai
+X-PUBLISHED-TTL:PT1H
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-APPLE-CALENDAR-COLOR:#C24B2A
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270101@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:廿四
+DESCRIPTION:公历：2027年1月1日 星期五\n藏历火马年：十一月
+ 廿四\n藏历月名：庄严月\n农历丙午年：冬月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270102@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年1月2日 星期六\n藏历火马年：十一月
+ 廿五\n藏历月名：庄严月\n农历丙午年：冬月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270103@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:廿六
+DESCRIPTION:公历：2027年1月3日 星期日\n藏历火马年：十一月
+ 廿六\n藏历月名：庄严月\n农历丙午年：冬月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270104@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:廿七
+DESCRIPTION:公历：2027年1月4日 星期一\n藏历火马年：十一月
+ 廿七\n藏历月名：庄严月\n农历丙午年：冬月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270105@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:廿八
+DESCRIPTION:公历：2027年1月5日 星期二\n藏历火马年：十一月
+ 廿八\n藏历月名：庄严月\n农历丙午年：冬月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270106@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:廿九
+DESCRIPTION:公历：2027年1月6日 星期三\n藏历火马年：十一月
+ 廿九\n藏历月名：庄严月\n农历丙午年：冬月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270107@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年1月7日 星期四\n藏历火马年：十一月
+ 三十\n藏历月名：庄严月\n农历丙午年：冬月三十\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270108@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:初一
+DESCRIPTION:公历：2027年1月8日 星期五\n藏历火马年：十二月
+ 初一\n藏历月名：满意月\n农历丙午年：腊月初一\n事项
+ ：\n禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270109@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:初二
+DESCRIPTION:公历：2027年1月9日 星期六\n藏历火马年：十二月
+ 初二\n藏历月名：满意月\n农历丙午年：腊月初二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270110@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:初三
+DESCRIPTION:公历：2027年1月10日 星期日\n藏历火马年：十二
+ 月初三\n藏历月名：满意月\n农历丙午年：腊月初三\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270111@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:初四
+DESCRIPTION:公历：2027年1月11日 星期一\n藏历火马年：十二
+ 月初四\n藏历月名：满意月\n农历丙午年：腊月初四\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270112@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:初五
+DESCRIPTION:公历：2027年1月12日 星期二\n藏历火马年：十二
+ 月初五\n藏历月名：满意月\n农历丙午年：腊月初五\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270113@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:初六
+DESCRIPTION:公历：2027年1月13日 星期三\n藏历火马年：十二
+ 月初六\n藏历月名：满意月\n农历丙午年：腊月初六\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270114@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:初七
+DESCRIPTION:公历：2027年1月14日 星期四\n藏历火马年：十二
+ 月初七\n藏历月名：满意月\n农历丙午年：腊月初七\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270115@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年1月15日 星期五\n藏历火马年：十二
+ 月初八\n藏历月名：满意月\n农历丙午年：腊月初八\n事
+ 项：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270116@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:初九
+DESCRIPTION:公历：2027年1月16日 星期六\n藏历火马年：十二
+ 月初九\n藏历月名：满意月\n农历丙午年：腊月初九\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270117@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年1月17日 星期日\n藏历火马年：十二
+ 月初十\n藏历月名：满意月\n农历丙午年：腊月初十\n事
+ 项：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270118@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:十一
+DESCRIPTION:公历：2027年1月18日 星期一\n藏历火马年：十二
+ 月十一\n藏历月名：满意月\n农历丙午年：腊月十一\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270119@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:十二
+DESCRIPTION:公历：2027年1月19日 星期二\n藏历火马年：十二
+ 月十二\n藏历月名：满意月\n农历丙午年：腊月十二\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270120@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:十三
+DESCRIPTION:公历：2027年1月20日 星期三\n藏历火马年：十二
+ 月十三\n藏历月名：满意月\n农历丙午年：腊月十三\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270121@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:十四
+DESCRIPTION:公历：2027年1月21日 星期四\n藏历火马年：十二
+ 月十四\n藏历月名：满意月\n农历丙午年：腊月十四\n事
+ 项：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270122@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年1月22日 星期五\n藏历火马年：十二
+ 月十五\n藏历月名：满意月\n农历丙午年：腊月十五\n事
+ 项：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270123@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:十六
+DESCRIPTION:公历：2027年1月23日 星期六\n藏历火马年：十二
+ 月十六\n藏历月名：满意月\n农历丙午年：腊月十六\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270124@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:十七
+DESCRIPTION:公历：2027年1月24日 星期日\n藏历火马年：十二
+ 月十七\n藏历月名：满意月\n农历丙午年：腊月十七\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270125@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:十八
+DESCRIPTION:公历：2027年1月25日 星期一\n藏历火马年：十二
+ 月十八\n藏历月名：满意月\n农历丙午年：腊月十八\n事
+ 项：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270126@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:十九
+DESCRIPTION:公历：2027年1月26日 星期二\n藏历火马年：十二
+ 月十九\n藏历月名：满意月\n农历丙午年：腊月十九\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270127@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:二十
+DESCRIPTION:公历：2027年1月27日 星期三\n藏历火马年：十二
+ 月二十\n藏历月名：满意月\n农历丙午年：腊月二十\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270128@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:廿二
+DESCRIPTION:公历：2027年1月28日 星期四\n藏历火马年：十二
+ 月廿二\n藏历月名：满意月\n农历丙午年：腊月廿一\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270129@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:廿三
+DESCRIPTION:公历：2027年1月29日 星期五\n藏历火马年：十二
+ 月廿三\n藏历月名：满意月\n农历丙午年：腊月廿二\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270130@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:廿四
+DESCRIPTION:公历：2027年1月30日 星期六\n藏历火马年：十二
+ 月廿四\n藏历月名：满意月\n农历丙午年：腊月廿三\n事
+ 项：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270131@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:闰廿四
+DESCRIPTION:公历：2027年1月31日 星期日\n藏历火马年：十二
+ 月闰廿四\n藏历月名：满意月\n农历丙午年：腊月廿四\n
+ 事项：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270201@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年2月1日 星期一\n藏历火马年：十二月
+ 廿五\n藏历月名：满意月\n农历丙午年：腊月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270202@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:廿六
+DESCRIPTION:公历：2027年2月2日 星期二\n藏历火马年：十二月
+ 廿六\n藏历月名：满意月\n农历丙午年：腊月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270203@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:廿七
+DESCRIPTION:公历：2027年2月3日 星期三\n藏历火马年：十二月
+ 廿七\n藏历月名：满意月\n农历丙午年：腊月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270204@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:廿八
+DESCRIPTION:公历：2027年2月4日 星期四\n藏历火马年：十二月
+ 廿八\n藏历月名：满意月\n农历丙午年：腊月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270205@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:廿九
+DESCRIPTION:公历：2027年2月5日 星期五\n藏历火马年：十二月
+ 廿九\n藏历月名：满意月\n农历丙午年：腊月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270206@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年2月6日 星期六\n藏历火马年：十二月
+ 三十\n藏历月名：满意月\n农历丙午年：腊月三十\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270207@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:初一
+DESCRIPTION:公历：2027年2月7日 星期日\n藏历火羊年：一月初
+ 一\n藏历月名：神变月\n农历丁未年：正月初一\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270208@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:初二
+DESCRIPTION:公历：2027年2月8日 星期一\n藏历火羊年：一月初
+ 二\n藏历月名：神变月\n农历丁未年：正月初二\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270209@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:初三 法王如意宝诞辰纪念日
+DESCRIPTION:公历：2027年2月9日 星期二\n藏历火羊年：一月初
+ 三\n藏历月名：神变月\n农历丁未年：正月初三\n事项：\n
+ 法王如意宝诞辰纪念日\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270210@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:初四
+DESCRIPTION:公历：2027年2月10日 星期三\n藏历火羊年：一月
+ 初四\n藏历月名：神变月\n农历丁未年：正月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270211@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:初五
+DESCRIPTION:公历：2027年2月11日 星期四\n藏历火羊年：一月
+ 初五\n藏历月名：神变月\n农历丁未年：正月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270212@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:初六
+DESCRIPTION:公历：2027年2月12日 星期五\n藏历火羊年：一月
+ 初六\n藏历月名：神变月\n农历丁未年：正月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270213@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:初七
+DESCRIPTION:公历：2027年2月13日 星期六\n藏历火羊年：一月
+ 初七\n藏历月名：神变月\n农历丁未年：正月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270214@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年2月14日 星期日\n藏历火羊年：一月
+ 初八\n藏历月名：神变月\n农历丁未年：正月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270215@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:初九
+DESCRIPTION:公历：2027年2月15日 星期一\n藏历火羊年：一月
+ 初九\n藏历月名：神变月\n农历丁未年：正月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270216@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年2月16日 星期二\n藏历火羊年：一月
+ 初十\n藏历月名：神变月\n农历丁未年：正月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270217@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:十一
+DESCRIPTION:公历：2027年2月17日 星期三\n藏历火羊年：一月
+ 十一\n藏历月名：神变月\n农历丁未年：正月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270218@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:十二
+DESCRIPTION:公历：2027年2月18日 星期四\n藏历火羊年：一月
+ 十二\n藏历月名：神变月\n农历丁未年：正月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270219@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:十三
+DESCRIPTION:公历：2027年2月19日 星期五\n藏历火羊年：一月
+ 十三\n藏历月名：神变月\n农历丁未年：正月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270220@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年2月20日 星期六\n藏历火羊年：一月
+ 十五\n藏历月名：神变月\n农历丁未年：正月十四\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270221@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:十六
+DESCRIPTION:公历：2027年2月21日 星期日\n藏历火羊年：一月
+ 十六\n藏历月名：神变月\n农历丁未年：正月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270222@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:十七
+DESCRIPTION:公历：2027年2月22日 星期一\n藏历火羊年：一月
+ 十七\n藏历月名：神变月\n农历丁未年：正月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270223@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:十八
+DESCRIPTION:公历：2027年2月23日 星期二\n藏历火羊年：一月
+ 十八\n藏历月名：神变月\n农历丁未年：正月十七\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270224@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:十九
+DESCRIPTION:公历：2027年2月24日 星期三\n藏历火羊年：一月
+ 十九\n藏历月名：神变月\n农历丁未年：正月十八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270225@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:二十
+DESCRIPTION:公历：2027年2月25日 星期四\n藏历火羊年：一月
+ 二十\n藏历月名：神变月\n农历丁未年：正月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270226@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:廿一
+DESCRIPTION:公历：2027年2月26日 星期五\n藏历火羊年：一月
+ 廿一\n藏历月名：神变月\n农历丁未年：正月二十\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270227@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:廿二
+DESCRIPTION:公历：2027年2月27日 星期六\n藏历火羊年：一月
+ 廿二\n藏历月名：神变月\n农历丁未年：正月廿一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270228@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:廿三
+DESCRIPTION:公历：2027年2月28日 星期日\n藏历火羊年：一月
+ 廿三\n藏历月名：神变月\n农历丁未年：正月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270301@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:廿四
+DESCRIPTION:公历：2027年3月1日 星期一\n藏历火羊年：一月廿
+ 四\n藏历月名：神变月\n农历丁未年：正月廿三\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270302@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年3月2日 星期二\n藏历火羊年：一月廿
+ 五\n藏历月名：神变月\n农历丁未年：正月廿四\n事项：\n
+ 空行母荟供日\n十斋日\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270303@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:廿六
+DESCRIPTION:公历：2027年3月3日 星期三\n藏历火羊年：一月廿
+ 六\n藏历月名：神变月\n农历丁未年：正月廿五\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270304@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:廿七
+DESCRIPTION:公历：2027年3月4日 星期四\n藏历火羊年：一月廿
+ 七\n藏历月名：神变月\n农历丁未年：正月廿六\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270305@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:廿八
+DESCRIPTION:公历：2027年3月5日 星期五\n藏历火羊年：一月廿
+ 八\n藏历月名：神变月\n农历丁未年：正月廿七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270306@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:闰廿八
+DESCRIPTION:公历：2027年3月6日 星期六\n藏历火羊年：一月闰
+ 廿八\n藏历月名：神变月\n农历丁未年：正月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270307@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:廿九
+DESCRIPTION:公历：2027年3月7日 星期日\n藏历火羊年：一月廿
+ 九\n藏历月名：神变月\n农历丁未年：正月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270308@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年3月8日 星期一\n藏历火羊年：一月三
+ 十\n藏历月名：神变月\n农历丁未年：二月初一\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270309@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:初一
+DESCRIPTION:公历：2027年3月9日 星期二\n藏历火羊年：二月初
+ 一\n藏历月名：苦行月\n农历丁未年：二月初二\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270310@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:初二
+DESCRIPTION:公历：2027年3月10日 星期三\n藏历火羊年：二月
+ 初二\n藏历月名：苦行月\n农历丁未年：二月初三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270311@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:初三
+DESCRIPTION:公历：2027年3月11日 星期四\n藏历火羊年：二月
+ 初三\n藏历月名：苦行月\n农历丁未年：二月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270312@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:初四
+DESCRIPTION:公历：2027年3月12日 星期五\n藏历火羊年：二月
+ 初四\n藏历月名：苦行月\n农历丁未年：二月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270313@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:初五
+DESCRIPTION:公历：2027年3月13日 星期六\n藏历火羊年：二月
+ 初五\n藏历月名：苦行月\n农历丁未年：二月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270314@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:初六
+DESCRIPTION:公历：2027年3月14日 星期日\n藏历火羊年：二月
+ 初六\n藏历月名：苦行月\n农历丁未年：二月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270315@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:初七
+DESCRIPTION:公历：2027年3月15日 星期一\n藏历火羊年：二月
+ 初七\n藏历月名：苦行月\n农历丁未年：二月初八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270316@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:初九
+DESCRIPTION:公历：2027年3月16日 星期二\n藏历火羊年：二月
+ 初九\n藏历月名：苦行月\n农历丁未年：二月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270317@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年3月17日 星期三\n藏历火羊年：二月
+ 初十\n藏历月名：苦行月\n农历丁未年：二月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270318@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:十一
+DESCRIPTION:公历：2027年3月18日 星期四\n藏历火羊年：二月
+ 十一\n藏历月名：苦行月\n农历丁未年：二月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270319@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:十二
+DESCRIPTION:公历：2027年3月19日 星期五\n藏历火羊年：二月
+ 十二\n藏历月名：苦行月\n农历丁未年：二月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270320@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:十三
+DESCRIPTION:公历：2027年3月20日 星期六\n藏历火羊年：二月
+ 十三\n藏历月名：苦行月\n农历丁未年：二月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270321@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:十四
+DESCRIPTION:公历：2027年3月21日 星期日\n藏历火羊年：二月
+ 十四\n藏历月名：苦行月\n农历丁未年：二月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270322@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年3月22日 星期一\n藏历火羊年：二月
+ 十五\n藏历月名：苦行月\n农历丁未年：二月十五\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270323@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:十六
+DESCRIPTION:公历：2027年3月23日 星期二\n藏历火羊年：二月
+ 十六\n藏历月名：苦行月\n农历丁未年：二月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270324@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:十七
+DESCRIPTION:公历：2027年3月24日 星期三\n藏历火羊年：二月
+ 十七\n藏历月名：苦行月\n农历丁未年：二月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270325@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:十八
+DESCRIPTION:公历：2027年3月25日 星期四\n藏历火羊年：二月
+ 十八\n藏历月名：苦行月\n农历丁未年：二月十八\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270326@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:十九
+DESCRIPTION:公历：2027年3月26日 星期五\n藏历火羊年：二月
+ 十九\n藏历月名：苦行月\n农历丁未年：二月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270327@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:二十
+DESCRIPTION:公历：2027年3月27日 星期六\n藏历火羊年：二月
+ 二十\n藏历月名：苦行月\n农历丁未年：二月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270328@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:廿一
+DESCRIPTION:公历：2027年3月28日 星期日\n藏历火羊年：二月
+ 廿一\n藏历月名：苦行月\n农历丁未年：二月廿一\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270329@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:廿二
+DESCRIPTION:公历：2027年3月29日 星期一\n藏历火羊年：二月
+ 廿二\n藏历月名：苦行月\n农历丁未年：二月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270330@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:廿三
+DESCRIPTION:公历：2027年3月30日 星期二\n藏历火羊年：二月
+ 廿三\n藏历月名：苦行月\n农历丁未年：二月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270331@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:廿四
+DESCRIPTION:公历：2027年3月31日 星期三\n藏历火羊年：二月
+ 廿四\n藏历月名：苦行月\n农历丁未年：二月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270401@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年4月1日 星期四\n藏历火羊年：二月廿
+ 五\n藏历月名：苦行月\n农历丁未年：二月廿五\n事项：\n
+ 空行母荟供日\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270402@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:廿六
+DESCRIPTION:公历：2027年4月2日 星期五\n藏历火羊年：二月廿
+ 六\n藏历月名：苦行月\n农历丁未年：二月廿六\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270403@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:廿七
+DESCRIPTION:公历：2027年4月3日 星期六\n藏历火羊年：二月廿
+ 七\n藏历月名：苦行月\n农历丁未年：二月廿七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270404@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:廿八
+DESCRIPTION:公历：2027年4月4日 星期日\n藏历火羊年：二月廿
+ 八\n藏历月名：苦行月\n农历丁未年：二月廿八\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270405@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:廿九
+DESCRIPTION:公历：2027年4月5日 星期一\n藏历火羊年：二月廿
+ 九\n藏历月名：苦行月\n农历丁未年：二月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270406@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年4月6日 星期二\n藏历火羊年：二月三
+ 十\n藏历月名：苦行月\n农历丁未年：二月三十\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270407@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:初一
+DESCRIPTION:公历：2027年4月7日 星期三\n藏历火羊年：二月初
+ 一\n藏历月名：苦行月\n农历丁未年：三月初一\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270408@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:初二
+DESCRIPTION:公历：2027年4月8日 星期四\n藏历火羊年：二月初
+ 二\n藏历月名：苦行月\n农历丁未年：三月初二\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270409@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:初三
+DESCRIPTION:公历：2027年4月9日 星期五\n藏历火羊年：二月初
+ 三\n藏历月名：苦行月\n农历丁未年：三月初三\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270410@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:初四
+DESCRIPTION:公历：2027年4月10日 星期六\n藏历火羊年：二月
+ 初四\n藏历月名：苦行月\n农历丁未年：三月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270411@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:初五
+DESCRIPTION:公历：2027年4月11日 星期日\n藏历火羊年：二月
+ 初五\n藏历月名：苦行月\n农历丁未年：三月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270412@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:初六
+DESCRIPTION:公历：2027年4月12日 星期一\n藏历火羊年：二月
+ 初六\n藏历月名：苦行月\n农历丁未年：三月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270413@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:初七
+DESCRIPTION:公历：2027年4月13日 星期二\n藏历火羊年：二月
+ 初七\n藏历月名：苦行月\n农历丁未年：三月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270414@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年4月14日 星期三\n藏历火羊年：二月
+ 初八\n藏历月名：苦行月\n农历丁未年：三月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270415@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:初九
+DESCRIPTION:公历：2027年4月15日 星期四\n藏历火羊年：二月
+ 初九\n藏历月名：苦行月\n农历丁未年：三月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270416@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年4月16日 星期五\n藏历火羊年：二月
+ 初十\n藏历月名：苦行月\n农历丁未年：三月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270417@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:十一
+DESCRIPTION:公历：2027年4月17日 星期六\n藏历火羊年：二月
+ 十一\n藏历月名：苦行月\n农历丁未年：三月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270418@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:十三
+DESCRIPTION:公历：2027年4月18日 星期日\n藏历火羊年：二月
+ 十三\n藏历月名：苦行月\n农历丁未年：三月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270419@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:十四
+DESCRIPTION:公历：2027年4月19日 星期一\n藏历火羊年：二月
+ 十四\n藏历月名：苦行月\n农历丁未年：三月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270420@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年4月20日 星期二\n藏历火羊年：二月
+ 十五\n藏历月名：苦行月\n农历丁未年：三月十四\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270421@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:十六
+DESCRIPTION:公历：2027年4月21日 星期三\n藏历火羊年：二月
+ 十六\n藏历月名：苦行月\n农历丁未年：三月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270422@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:十七
+DESCRIPTION:公历：2027年4月22日 星期四\n藏历火羊年：二月
+ 十七\n藏历月名：苦行月\n农历丁未年：三月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270423@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:十八
+DESCRIPTION:公历：2027年4月23日 星期五\n藏历火羊年：二月
+ 十八\n藏历月名：苦行月\n农历丁未年：三月十七\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270424@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:十九
+DESCRIPTION:公历：2027年4月24日 星期六\n藏历火羊年：二月
+ 十九\n藏历月名：苦行月\n农历丁未年：三月十八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270425@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:二十
+DESCRIPTION:公历：2027年4月25日 星期日\n藏历火羊年：二月
+ 二十\n藏历月名：苦行月\n农历丁未年：三月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270426@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:廿一
+DESCRIPTION:公历：2027年4月26日 星期一\n藏历火羊年：二月
+ 廿一\n藏历月名：苦行月\n农历丁未年：三月二十\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270427@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:闰廿一
+DESCRIPTION:公历：2027年4月27日 星期二\n藏历火羊年：二月
+ 闰廿一\n藏历月名：苦行月\n农历丁未年：三月廿一\n事
+ 项：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历
+ 月历藏历-禁私印销售.pdf（算法生成，固定法会与节日规
+ 则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270428@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:廿二
+DESCRIPTION:公历：2027年4月28日 星期三\n藏历火羊年：二月
+ 廿二\n藏历月名：苦行月\n农历丁未年：三月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270429@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:廿三
+DESCRIPTION:公历：2027年4月29日 星期四\n藏历火羊年：二月
+ 廿三\n藏历月名：苦行月\n农历丁未年：三月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270430@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:廿四
+DESCRIPTION:公历：2027年4月30日 星期五\n藏历火羊年：二月
+ 廿四\n藏历月名：苦行月\n农历丁未年：三月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270501@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年5月1日 星期六\n藏历火羊年：二月廿
+ 五\n藏历月名：苦行月\n农历丁未年：三月廿五\n事项：\n
+ 空行母荟供日\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270502@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:廿六
+DESCRIPTION:公历：2027年5月2日 星期日\n藏历火羊年：二月廿
+ 六\n藏历月名：苦行月\n农历丁未年：三月廿六\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270503@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:廿七
+DESCRIPTION:公历：2027年5月3日 星期一\n藏历火羊年：二月廿
+ 七\n藏历月名：苦行月\n农历丁未年：三月廿七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270504@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:廿八
+DESCRIPTION:公历：2027年5月4日 星期二\n藏历火羊年：二月廿
+ 八\n藏历月名：苦行月\n农历丁未年：三月廿八\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270505@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:廿九
+DESCRIPTION:公历：2027年5月5日 星期三\n藏历火羊年：二月廿
+ 九\n藏历月名：苦行月\n农历丁未年：三月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270506@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年5月6日 星期四\n藏历火羊年：二月三
+ 十\n藏历月名：苦行月\n农历丁未年：四月初一\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270507@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:初一
+DESCRIPTION:公历：2027年5月7日 星期五\n藏历火羊年：三月初
+ 一\n藏历月名：具香月\n农历丁未年：四月初二\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270508@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:初二
+DESCRIPTION:公历：2027年5月8日 星期六\n藏历火羊年：三月初
+ 二\n藏历月名：具香月\n农历丁未年：四月初三\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270509@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:初三
+DESCRIPTION:公历：2027年5月9日 星期日\n藏历火羊年：三月初
+ 三\n藏历月名：具香月\n农历丁未年：四月初四\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270510@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:初四
+DESCRIPTION:公历：2027年5月10日 星期一\n藏历火羊年：三月
+ 初四\n藏历月名：具香月\n农历丁未年：四月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270511@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:初五
+DESCRIPTION:公历：2027年5月11日 星期二\n藏历火羊年：三月
+ 初五\n藏历月名：具香月\n农历丁未年：四月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270512@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:初七
+DESCRIPTION:公历：2027年5月12日 星期三\n藏历火羊年：三月
+ 初七\n藏历月名：具香月\n农历丁未年：四月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270513@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年5月13日 星期四\n藏历火羊年：三月
+ 初八\n藏历月名：具香月\n农历丁未年：四月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270514@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:初九
+DESCRIPTION:公历：2027年5月14日 星期五\n藏历火羊年：三月
+ 初九\n藏历月名：具香月\n农历丁未年：四月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270515@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年5月15日 星期六\n藏历火羊年：三月
+ 初十\n藏历月名：具香月\n农历丁未年：四月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270516@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:十一
+DESCRIPTION:公历：2027年5月16日 星期日\n藏历火羊年：三月
+ 十一\n藏历月名：具香月\n农历丁未年：四月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270517@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:十二
+DESCRIPTION:公历：2027年5月17日 星期一\n藏历火羊年：三月
+ 十二\n藏历月名：具香月\n农历丁未年：四月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270518@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:十三
+DESCRIPTION:公历：2027年5月18日 星期二\n藏历火羊年：三月
+ 十三\n藏历月名：具香月\n农历丁未年：四月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270519@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:十四
+DESCRIPTION:公历：2027年5月19日 星期三\n藏历火羊年：三月
+ 十四\n藏历月名：具香月\n农历丁未年：四月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270520@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年5月20日 星期四\n藏历火羊年：三月
+ 十五\n藏历月名：具香月\n农历丁未年：四月十五\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270521@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:十六
+DESCRIPTION:公历：2027年5月21日 星期五\n藏历火羊年：三月
+ 十六\n藏历月名：具香月\n农历丁未年：四月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270522@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:十七
+DESCRIPTION:公历：2027年5月22日 星期六\n藏历火羊年：三月
+ 十七\n藏历月名：具香月\n农历丁未年：四月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270523@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:十八
+DESCRIPTION:公历：2027年5月23日 星期日\n藏历火羊年：三月
+ 十八\n藏历月名：具香月\n农历丁未年：四月十八\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270524@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:十九
+DESCRIPTION:公历：2027年5月24日 星期一\n藏历火羊年：三月
+ 十九\n藏历月名：具香月\n农历丁未年：四月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270525@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:二十
+DESCRIPTION:公历：2027年5月25日 星期二\n藏历火羊年：三月
+ 二十\n藏历月名：具香月\n农历丁未年：四月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270526@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:廿一
+DESCRIPTION:公历：2027年5月26日 星期三\n藏历火羊年：三月
+ 廿一\n藏历月名：具香月\n农历丁未年：四月廿一\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270527@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:廿二
+DESCRIPTION:公历：2027年5月27日 星期四\n藏历火羊年：三月
+ 廿二\n藏历月名：具香月\n农历丁未年：四月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270528@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:廿三
+DESCRIPTION:公历：2027年5月28日 星期五\n藏历火羊年：三月
+ 廿三\n藏历月名：具香月\n农历丁未年：四月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270529@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:廿四
+DESCRIPTION:公历：2027年5月29日 星期六\n藏历火羊年：三月
+ 廿四\n藏历月名：具香月\n农历丁未年：四月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270530@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年5月30日 星期日\n藏历火羊年：三月
+ 廿五\n藏历月名：具香月\n农历丁未年：四月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270531@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:廿六
+DESCRIPTION:公历：2027年5月31日 星期一\n藏历火羊年：三月
+ 廿六\n藏历月名：具香月\n农历丁未年：四月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270601@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:廿七
+DESCRIPTION:公历：2027年6月1日 星期二\n藏历火羊年：三月廿
+ 七\n藏历月名：具香月\n农历丁未年：四月廿七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270602@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:廿八
+DESCRIPTION:公历：2027年6月2日 星期三\n藏历火羊年：三月廿
+ 八\n藏历月名：具香月\n农历丁未年：四月廿八\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270603@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:廿九
+DESCRIPTION:公历：2027年6月3日 星期四\n藏历火羊年：三月廿
+ 九\n藏历月名：具香月\n农历丁未年：四月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270604@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年6月4日 星期五\n藏历火羊年：三月三
+ 十\n藏历月名：具香月\n农历丁未年：四月三十\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270605@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:初一 🐟
+DESCRIPTION:公历：2027年6月5日 星期六\n藏历火羊年：四月初
+ 一\n藏历月名：萨嘎月\n农历丁未年：五月初一\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270606@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:初二 🐟
+DESCRIPTION:公历：2027年6月6日 星期日\n藏历火羊年：四月初
+ 二\n藏历月名：萨嘎月\n农历丁未年：五月初二\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270607@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:初三 🐟
+DESCRIPTION:公历：2027年6月7日 星期一\n藏历火羊年：四月初
+ 三\n藏历月名：萨嘎月\n农历丁未年：五月初三\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270608@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:初四 🐟
+DESCRIPTION:公历：2027年6月8日 星期二\n藏历火羊年：四月初
+ 四\n藏历月名：萨嘎月\n农历丁未年：五月初四\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270609@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:初五 🐟
+DESCRIPTION:公历：2027年6月9日 星期三\n藏历火羊年：四月初
+ 五\n藏历月名：萨嘎月\n农历丁未年：五月初五\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270610@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:初六 🐟
+DESCRIPTION:公历：2027年6月10日 星期四\n藏历火羊年：四月
+ 初六\n藏历月名：萨嘎月\n农历丁未年：五月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270611@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:初七 随念本师法会 🐟
+DESCRIPTION:公历：2027年6月11日 星期五\n藏历火羊年：四月
+ 初七\n藏历月名：萨嘎月\n农历丁未年：五月初七\n事项
+ ：\n随念本师法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270612@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:初八 随念本师法会 🐟
+DESCRIPTION:公历：2027年6月12日 星期六\n藏历火羊年：四月
+ 初八\n藏历月名：萨嘎月\n农历丁未年：五月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n随念本师法会
+ \n来源：2027日历月历藏历-禁私印销售.pdf（算法生成，固
+ 定法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270613@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:初九 金刚萨埵法会 🐟
+DESCRIPTION:公历：2027年6月13日 星期日\n藏历火羊年：四月
+ 初九\n藏历月名：萨嘎月\n农历丁未年：五月初九\n事项
+ ：\n金刚萨埵法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270614@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:十一 金刚萨埵法会 🐟
+DESCRIPTION:公历：2027年6月14日 星期一\n藏历火羊年：四月
+ 十一\n藏历月名：萨嘎月\n农历丁未年：五月初十\n事项
+ ：\n金刚萨埵法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270615@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:十二 金刚萨埵法会 🐟
+DESCRIPTION:公历：2027年6月15日 星期二\n藏历火羊年：四月
+ 十二\n藏历月名：萨嘎月\n农历丁未年：五月十一\n事项
+ ：\n金刚萨埵法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270616@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:十三 金刚萨埵法会 🐟
+DESCRIPTION:公历：2027年6月16日 星期三\n藏历火羊年：四月
+ 十三\n藏历月名：萨嘎月\n农历丁未年：五月十二\n事项
+ ：\n金刚萨埵法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270617@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:十四 金刚萨埵法会 🐟
+DESCRIPTION:公历：2027年6月17日 星期四\n藏历火羊年：四月
+ 十四\n藏历月名：萨嘎月\n农历丁未年：五月十三\n事项
+ ：\n金刚萨埵法会\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270618@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:十五 随念本师法会 🐟
+DESCRIPTION:公历：2027年6月18日 星期五\n藏历火羊年：四月
+ 十五\n藏历月名：萨嘎月\n农历丁未年：五月十四\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n随念本师
+ 法会\n来源：2027日历月历藏历-禁私印销售.pdf（算法生成
+ ，固定法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270619@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:十六 🐟
+DESCRIPTION:公历：2027年6月19日 星期六\n藏历火羊年：四月
+ 十六\n藏历月名：萨嘎月\n农历丁未年：五月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270620@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:闰十六 🐟
+DESCRIPTION:公历：2027年6月20日 星期日\n藏历火羊年：四月
+ 闰十六\n藏历月名：萨嘎月\n农历丁未年：五月十六\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270621@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:十七 🐟
+DESCRIPTION:公历：2027年6月21日 星期一\n藏历火羊年：四月
+ 十七\n藏历月名：萨嘎月\n农历丁未年：五月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270622@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:十八 🐟
+DESCRIPTION:公历：2027年6月22日 星期二\n藏历火羊年：四月
+ 十八\n藏历月名：萨嘎月\n农历丁未年：五月十八\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270623@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:十九 🐟
+DESCRIPTION:公历：2027年6月23日 星期三\n藏历火羊年：四月
+ 十九\n藏历月名：萨嘎月\n农历丁未年：五月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270624@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:二十 🐟
+DESCRIPTION:公历：2027年6月24日 星期四\n藏历火羊年：四月
+ 二十\n藏历月名：萨嘎月\n农历丁未年：五月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270625@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:廿一 🐟
+DESCRIPTION:公历：2027年6月25日 星期五\n藏历火羊年：四月
+ 廿一\n藏历月名：萨嘎月\n农历丁未年：五月廿一\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270626@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:廿二 🐟
+DESCRIPTION:公历：2027年6月26日 星期六\n藏历火羊年：四月
+ 廿二\n藏历月名：萨嘎月\n农历丁未年：五月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270627@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:廿三 🐟
+DESCRIPTION:公历：2027年6月27日 星期日\n藏历火羊年：四月
+ 廿三\n藏历月名：萨嘎月\n农历丁未年：五月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270628@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:廿四 🐟
+DESCRIPTION:公历：2027年6月28日 星期一\n藏历火羊年：四月
+ 廿四\n藏历月名：萨嘎月\n农历丁未年：五月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270629@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:廿五 空行母荟供日 🐟
+DESCRIPTION:公历：2027年6月29日 星期二\n藏历火羊年：四月
+ 廿五\n藏历月名：萨嘎月\n农历丁未年：五月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270630@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:廿六 🐟
+DESCRIPTION:公历：2027年6月30日 星期三\n藏历火羊年：四月
+ 廿六\n藏历月名：萨嘎月\n农历丁未年：五月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270701@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:廿七 🐟
+DESCRIPTION:公历：2027年7月1日 星期四\n藏历火羊年：四月廿
+ 七\n藏历月名：萨嘎月\n农历丁未年：五月廿七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270702@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:廿八 三祖师涅槃法会-法王如意宝 🐟
+DESCRIPTION:公历：2027年7月2日 星期五\n藏历火羊年：四月廿
+ 八\n藏历月名：萨嘎月\n农历丁未年：五月廿八\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270703@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:廿九 三祖师涅槃法会-麦彭仁波切 🐟
+DESCRIPTION:公历：2027年7月3日 星期六\n藏历火羊年：四月廿
+ 九\n藏历月名：萨嘎月\n农历丁未年：五月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270704@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:三十 三祖师涅槃法会-白玛邓灯尊者 🐟
+DESCRIPTION:公历：2027年7月4日 星期日\n藏历火羊年：四月三
+ 十\n藏历月名：萨嘎月\n农历丁未年：六月初一\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270705@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:初一
+DESCRIPTION:公历：2027年7月5日 星期一\n藏历火羊年：五月初
+ 一\n藏历月名：作净月\n农历丁未年：六月初二\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270706@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:初三
+DESCRIPTION:公历：2027年7月6日 星期二\n藏历火羊年：五月初
+ 三\n藏历月名：作净月\n农历丁未年：六月初三\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270707@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:初四
+DESCRIPTION:公历：2027年7月7日 星期三\n藏历火羊年：五月初
+ 四\n藏历月名：作净月\n农历丁未年：六月初四\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270708@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:初五
+DESCRIPTION:公历：2027年7月8日 星期四\n藏历火羊年：五月初
+ 五\n藏历月名：作净月\n农历丁未年：六月初五\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270709@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:初六
+DESCRIPTION:公历：2027年7月9日 星期五\n藏历火羊年：五月初
+ 六\n藏历月名：作净月\n农历丁未年：六月初六\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270710@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:初七
+DESCRIPTION:公历：2027年7月10日 星期六\n藏历火羊年：五月
+ 初七\n藏历月名：作净月\n农历丁未年：六月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270711@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年7月11日 星期日\n藏历火羊年：五月
+ 初八\n藏历月名：作净月\n农历丁未年：六月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270712@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:初九
+DESCRIPTION:公历：2027年7月12日 星期一\n藏历火羊年：五月
+ 初九\n藏历月名：作净月\n农历丁未年：六月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270713@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年7月13日 星期二\n藏历火羊年：五月
+ 初十\n藏历月名：作净月\n农历丁未年：六月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270714@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:十一
+DESCRIPTION:公历：2027年7月14日 星期三\n藏历火羊年：五月
+ 十一\n藏历月名：作净月\n农历丁未年：六月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270715@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:十二
+DESCRIPTION:公历：2027年7月15日 星期四\n藏历火羊年：五月
+ 十二\n藏历月名：作净月\n农历丁未年：六月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270716@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:十三
+DESCRIPTION:公历：2027年7月16日 星期五\n藏历火羊年：五月
+ 十三\n藏历月名：作净月\n农历丁未年：六月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270717@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:十四
+DESCRIPTION:公历：2027年7月17日 星期六\n藏历火羊年：五月
+ 十四\n藏历月名：作净月\n农历丁未年：六月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270718@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年7月18日 星期日\n藏历火羊年：五月
+ 十五\n藏历月名：作净月\n农历丁未年：六月十五\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270719@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:十六
+DESCRIPTION:公历：2027年7月19日 星期一\n藏历火羊年：五月
+ 十六\n藏历月名：作净月\n农历丁未年：六月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270720@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:十七
+DESCRIPTION:公历：2027年7月20日 星期二\n藏历火羊年：五月
+ 十七\n藏历月名：作净月\n农历丁未年：六月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270721@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:十八
+DESCRIPTION:公历：2027年7月21日 星期三\n藏历火羊年：五月
+ 十八\n藏历月名：作净月\n农历丁未年：六月十八\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270722@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:十九
+DESCRIPTION:公历：2027年7月22日 星期四\n藏历火羊年：五月
+ 十九\n藏历月名：作净月\n农历丁未年：六月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270723@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:二十
+DESCRIPTION:公历：2027年7月23日 星期五\n藏历火羊年：五月
+ 二十\n藏历月名：作净月\n农历丁未年：六月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270724@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:廿一
+DESCRIPTION:公历：2027年7月24日 星期六\n藏历火羊年：五月
+ 廿一\n藏历月名：作净月\n农历丁未年：六月廿一\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270725@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:廿二
+DESCRIPTION:公历：2027年7月25日 星期日\n藏历火羊年：五月
+ 廿二\n藏历月名：作净月\n农历丁未年：六月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270726@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:廿三
+DESCRIPTION:公历：2027年7月26日 星期一\n藏历火羊年：五月
+ 廿三\n藏历月名：作净月\n农历丁未年：六月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270727@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:廿四
+DESCRIPTION:公历：2027年7月27日 星期二\n藏历火羊年：五月
+ 廿四\n藏历月名：作净月\n农历丁未年：六月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270728@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年7月28日 星期三\n藏历火羊年：五月
+ 廿五\n藏历月名：作净月\n农历丁未年：六月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270729@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:廿六
+DESCRIPTION:公历：2027年7月29日 星期四\n藏历火羊年：五月
+ 廿六\n藏历月名：作净月\n农历丁未年：六月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270730@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:廿七
+DESCRIPTION:公历：2027年7月30日 星期五\n藏历火羊年：五月
+ 廿七\n藏历月名：作净月\n农历丁未年：六月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270731@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:廿八
+DESCRIPTION:公历：2027年7月31日 星期六\n藏历火羊年：五月
+ 廿八\n藏历月名：作净月\n农历丁未年：六月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270801@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:廿九
+DESCRIPTION:公历：2027年8月1日 星期日\n藏历火羊年：五月廿
+ 九\n藏历月名：作净月\n农历丁未年：六月廿九\n事项：\n
+ 十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算法生
+ 成，固定法会与节日规则已整理，年度择日文字待校对
+ ）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270802@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年8月2日 星期一\n藏历火羊年：五月三
+ 十\n藏历月名：作净月\n农历丁未年：七月初一\n事项：\n
+ 释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270803@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:初一 地藏法会
+DESCRIPTION:公历：2027年8月3日 星期二\n藏历火羊年：六月初
+ 一\n藏历月名：明净月\n农历丁未年：七月初二\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n地藏法会\n来源：2027
+ 日历月历藏历-禁私印销售.pdf（算法生成，固定法会与节
+ 日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270804@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:初二 地藏法会
+DESCRIPTION:公历：2027年8月4日 星期三\n藏历火羊年：六月初
+ 二\n藏历月名：明净月\n农历丁未年：七月初三\n事项：\n
+ 地藏法会\n来源：2027日历月历藏历-禁私印销售.pdf（算法
+ 生成，固定法会与节日规则已整理，年度择日文字待校
+ 对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270805@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:初三 地藏法会
+DESCRIPTION:公历：2027年8月5日 星期四\n藏历火羊年：六月初
+ 三\n藏历月名：明净月\n农历丁未年：七月初四\n事项：\n
+ 地藏法会\n来源：2027日历月历藏历-禁私印销售.pdf（算法
+ 生成，固定法会与节日规则已整理，年度择日文字待校
+ 对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270806@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:初四 大藏经法会
+DESCRIPTION:公历：2027年8月6日 星期五\n藏历火羊年：六月初
+ 四\n藏历月名：明净月\n农历丁未年：七月初五\n事项：\n
+ 大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270807@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:初六 大藏经法会
+DESCRIPTION:公历：2027年8月7日 星期六\n藏历火羊年：六月初
+ 六\n藏历月名：明净月\n农历丁未年：七月初六\n事项：\n
+ 大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270808@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:初七 大藏经法会
+DESCRIPTION:公历：2027年8月8日 星期日\n藏历火羊年：六月初
+ 七\n藏历月名：明净月\n农历丁未年：七月初七\n事项：\n
+ 大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270809@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:初八 大藏经法会 🐟
+DESCRIPTION:公历：2027年8月9日 星期一\n藏历火羊年：六月初
+ 八\n藏历月名：明净月\n农历丁未年：七月初八\n事项：\n
+ 药师佛节日\n作何善恶成千倍\n十斋日\n大藏经法会\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270810@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:初九 大藏经法会
+DESCRIPTION:公历：2027年8月10日 星期二\n藏历火羊年：六月
+ 初九\n藏历月名：明净月\n农历丁未年：七月初九\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270811@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:初十 大藏经法会 莲师荟供日
+DESCRIPTION:公历：2027年8月11日 星期三\n藏历火羊年：六月
+ 初十\n藏历月名：明净月\n农历丁未年：七月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n大藏经法会\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270812@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:十一 大藏经法会
+DESCRIPTION:公历：2027年8月12日 星期四\n藏历火羊年：六月
+ 十一\n藏历月名：明净月\n农历丁未年：七月十一\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270813@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:十二 大藏经法会
+DESCRIPTION:公历：2027年8月13日 星期五\n藏历火羊年：六月
+ 十二\n藏历月名：明净月\n农历丁未年：七月十二\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270814@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:十三 大藏经法会
+DESCRIPTION:公历：2027年8月14日 星期六\n藏历火羊年：六月
+ 十三\n藏历月名：明净月\n农历丁未年：七月十三\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270815@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:闰十三 大藏经法会
+DESCRIPTION:公历：2027年8月15日 星期日\n藏历火羊年：六月
+ 闰十三\n藏历月名：明净月\n农历丁未年：七月十四\n事
+ 项：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私
+ 印销售.pdf（算法生成，固定法会与节日规则已整理，年
+ 度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270816@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:十四 大藏经法会
+DESCRIPTION:公历：2027年8月16日 星期一\n藏历火羊年：六月
+ 十四\n藏历月名：明净月\n农历丁未年：七月十五\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270817@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:十五 大藏经法会 🐟
+DESCRIPTION:公历：2027年8月17日 星期二\n藏历火羊年：六月
+ 十五\n藏历月名：明净月\n农历丁未年：七月十六\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n大藏经法会\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270818@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:十六 大藏经法会
+DESCRIPTION:公历：2027年8月18日 星期三\n藏历火羊年：六月
+ 十六\n藏历月名：明净月\n农历丁未年：七月十七\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270819@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:十七 大藏经法会
+DESCRIPTION:公历：2027年8月19日 星期四\n藏历火羊年：六月
+ 十七\n藏历月名：明净月\n农历丁未年：七月十八\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270820@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:十八 大藏经法会
+DESCRIPTION:公历：2027年8月20日 星期五\n藏历火羊年：六月
+ 十八\n藏历月名：明净月\n农历丁未年：七月十九\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n大藏经法会\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270821@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:十九 大藏经法会
+DESCRIPTION:公历：2027年8月21日 星期六\n藏历火羊年：六月
+ 十九\n藏历月名：明净月\n农历丁未年：七月二十\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270822@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:二十 大藏经法会
+DESCRIPTION:公历：2027年8月22日 星期日\n藏历火羊年：六月
+ 二十\n藏历月名：明净月\n农历丁未年：七月廿一\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270823@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:廿一 大藏经法会
+DESCRIPTION:公历：2027年8月23日 星期一\n藏历火羊年：六月
+ 廿一\n藏历月名：明净月\n农历丁未年：七月廿二\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n大藏经法会\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270824@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:廿二 大藏经法会
+DESCRIPTION:公历：2027年8月24日 星期二\n藏历火羊年：六月
+ 廿二\n藏历月名：明净月\n农历丁未年：七月廿三\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270825@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:廿三 大藏经法会
+DESCRIPTION:公历：2027年8月25日 星期三\n藏历火羊年：六月
+ 廿三\n藏历月名：明净月\n农历丁未年：七月廿四\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270826@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:廿四 大藏经法会
+DESCRIPTION:公历：2027年8月26日 星期四\n藏历火羊年：六月
+ 廿四\n藏历月名：明净月\n农历丁未年：七月廿五\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270827@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:廿五 大藏经法会 空行母荟供日
+DESCRIPTION:公历：2027年8月27日 星期五\n藏历火羊年：六月
+ 廿五\n藏历月名：明净月\n农历丁未年：七月廿六\n事项
+ ：\n空行母荟供日\n大藏经法会\n来源：2027日历月历藏历-
+ 禁私印销售.pdf（算法生成，固定法会与节日规则已整理
+ ，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270828@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:廿六 大藏经法会
+DESCRIPTION:公历：2027年8月28日 星期六\n藏历火羊年：六月
+ 廿六\n藏历月名：明净月\n农历丁未年：七月廿七\n事项
+ ：\n大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf
+ （算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270829@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:廿七 大藏经法会
+DESCRIPTION:公历：2027年8月29日 星期日\n藏历火羊年：六月
+ 廿七\n藏历月名：明净月\n农历丁未年：七月廿八\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270830@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:廿九 大藏经法会
+DESCRIPTION:公历：2027年8月30日 星期一\n藏历火羊年：六月
+ 廿九\n藏历月名：明净月\n农历丁未年：七月廿九\n事项
+ ：\n十斋日\n大藏经法会\n来源：2027日历月历藏历-禁私印
+ 销售.pdf（算法生成，固定法会与节日规则已整理，年度
+ 择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270831@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:三十 大藏经法会 🐟
+DESCRIPTION:公历：2027年8月31日 星期二\n藏历火羊年：六月
+ 三十\n藏历月名：明净月\n农历丁未年：七月三十\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n大藏经
+ 法会\n来源：2027日历月历藏历-禁私印销售.pdf（算法生成
+ ，固定法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270901@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:初一 大藏经法会
+DESCRIPTION:公历：2027年9月1日 星期三\n藏历火羊年：七月初
+ 一\n藏历月名：具醉月\n农历丁未年：八月初一\n事项：\n
+ 禅定胜王佛节日\n作何善恶成百倍\n十斋日\n大藏经法会\n
+ 来源：2027日历月历藏历-禁私印销售.pdf（算法生成，固
+ 定法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270902@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:初二 大藏经法会
+DESCRIPTION:公历：2027年9月2日 星期四\n藏历火羊年：七月初
+ 二\n藏历月名：具醉月\n农历丁未年：八月初二\n事项：\n
+ 大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270903@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:初三 大藏经法会
+DESCRIPTION:公历：2027年9月3日 星期五\n藏历火羊年：七月初
+ 三\n藏历月名：具醉月\n农历丁未年：八月初三\n事项：\n
+ 大藏经法会\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270904@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:初四
+DESCRIPTION:公历：2027年9月4日 星期六\n藏历火羊年：七月初
+ 四\n藏历月名：具醉月\n农历丁未年：八月初四\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270905@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:初五
+DESCRIPTION:公历：2027年9月5日 星期日\n藏历火羊年：七月初
+ 五\n藏历月名：具醉月\n农历丁未年：八月初五\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270906@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:初六
+DESCRIPTION:公历：2027年9月6日 星期一\n藏历火羊年：七月初
+ 六\n藏历月名：具醉月\n农历丁未年：八月初六\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270907@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:初七
+DESCRIPTION:公历：2027年9月7日 星期二\n藏历火羊年：七月初
+ 七\n藏历月名：具醉月\n农历丁未年：八月初七\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270908@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:初八 大恩上师诞辰 🐟
+DESCRIPTION:公历：2027年9月8日 星期三\n藏历火羊年：七月初
+ 八\n藏历月名：具醉月\n农历丁未年：八月初八\n事项：\n
+ 药师佛节日\n作何善恶成千倍\n十斋日\n大恩上师诞辰\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270909@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:初九
+DESCRIPTION:公历：2027年9月9日 星期四\n藏历火羊年：七月初
+ 九\n藏历月名：具醉月\n农历丁未年：八月初九\n来源：20
+ 27日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270910@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年9月10日 星期五\n藏历火羊年：七月
+ 初十\n藏历月名：具醉月\n农历丁未年：八月初十\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270911@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:十一
+DESCRIPTION:公历：2027年9月11日 星期六\n藏历火羊年：七月
+ 十一\n藏历月名：具醉月\n农历丁未年：八月十一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270912@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:十二
+DESCRIPTION:公历：2027年9月12日 星期日\n藏历火羊年：七月
+ 十二\n藏历月名：具醉月\n农历丁未年：八月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270913@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:十三
+DESCRIPTION:公历：2027年9月13日 星期一\n藏历火羊年：七月
+ 十三\n藏历月名：具醉月\n农历丁未年：八月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270914@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:十四
+DESCRIPTION:公历：2027年9月14日 星期二\n藏历火羊年：七月
+ 十四\n藏历月名：具醉月\n农历丁未年：八月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270915@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年9月15日 星期三\n藏历火羊年：七月
+ 十五\n藏历月名：具醉月\n农历丁未年：八月十五\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270916@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:十六
+DESCRIPTION:公历：2027年9月16日 星期四\n藏历火羊年：七月
+ 十六\n藏历月名：具醉月\n农历丁未年：八月十六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270917@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:十七
+DESCRIPTION:公历：2027年9月17日 星期五\n藏历火羊年：七月
+ 十七\n藏历月名：具醉月\n农历丁未年：八月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270918@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:十八
+DESCRIPTION:公历：2027年9月18日 星期六\n藏历火羊年：七月
+ 十八\n藏历月名：具醉月\n农历丁未年：八月十八\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270919@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:十九
+DESCRIPTION:公历：2027年9月19日 星期日\n藏历火羊年：七月
+ 十九\n藏历月名：具醉月\n农历丁未年：八月十九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270920@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:二十
+DESCRIPTION:公历：2027年9月20日 星期一\n藏历火羊年：七月
+ 二十\n藏历月名：具醉月\n农历丁未年：八月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270921@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:廿一
+DESCRIPTION:公历：2027年9月21日 星期二\n藏历火羊年：七月
+ 廿一\n藏历月名：具醉月\n农历丁未年：八月廿一\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270922@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:廿二
+DESCRIPTION:公历：2027年9月22日 星期三\n藏历火羊年：七月
+ 廿二\n藏历月名：具醉月\n农历丁未年：八月廿二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270923@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:廿三
+DESCRIPTION:公历：2027年9月23日 星期四\n藏历火羊年：七月
+ 廿三\n藏历月名：具醉月\n农历丁未年：八月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270924@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:廿四
+DESCRIPTION:公历：2027年9月24日 星期五\n藏历火羊年：七月
+ 廿四\n藏历月名：具醉月\n农历丁未年：八月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270925@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年9月25日 星期六\n藏历火羊年：七月
+ 廿五\n藏历月名：具醉月\n农历丁未年：八月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270926@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:廿六
+DESCRIPTION:公历：2027年9月26日 星期日\n藏历火羊年：七月
+ 廿六\n藏历月名：具醉月\n农历丁未年：八月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270927@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:廿七
+DESCRIPTION:公历：2027年9月27日 星期一\n藏历火羊年：七月
+ 廿七\n藏历月名：具醉月\n农历丁未年：八月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270928@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:廿八
+DESCRIPTION:公历：2027年9月28日 星期二\n藏历火羊年：七月
+ 廿八\n藏历月名：具醉月\n农历丁未年：八月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270929@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:廿九
+DESCRIPTION:公历：2027年9月29日 星期三\n藏历火羊年：七月
+ 廿九\n藏历月名：具醉月\n农历丁未年：八月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20270930@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年9月30日 星期四\n藏历火羊年：七月
+ 三十\n藏历月名：具醉月\n农历丁未年：九月初一\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271001@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:初二
+DESCRIPTION:公历：2027年10月1日 星期五\n藏历火羊年：八月
+ 初二\n藏历月名：具贤月\n农历丁未年：九月初二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271002@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:初三
+DESCRIPTION:公历：2027年10月2日 星期六\n藏历火羊年：八月
+ 初三\n藏历月名：具贤月\n农历丁未年：九月初三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271003@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:初四
+DESCRIPTION:公历：2027年10月3日 星期日\n藏历火羊年：八月
+ 初四\n藏历月名：具贤月\n农历丁未年：九月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271004@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:初五
+DESCRIPTION:公历：2027年10月4日 星期一\n藏历火羊年：八月
+ 初五\n藏历月名：具贤月\n农历丁未年：九月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271005@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:初六
+DESCRIPTION:公历：2027年10月5日 星期二\n藏历火羊年：八月
+ 初六\n藏历月名：具贤月\n农历丁未年：九月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271006@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:初七
+DESCRIPTION:公历：2027年10月6日 星期三\n藏历火羊年：八月
+ 初七\n藏历月名：具贤月\n农历丁未年：九月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271007@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年10月7日 星期四\n藏历火羊年：八月
+ 初八\n藏历月名：具贤月\n农历丁未年：九月初八\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n十斋日\n来源：2027日
+ 历月历藏历-禁私印销售.pdf（算法生成，固定法会与节日
+ 规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271008@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:初九
+DESCRIPTION:公历：2027年10月8日 星期五\n藏历火羊年：八月
+ 初九\n藏历月名：具贤月\n农历丁未年：九月初九\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271009@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:闰初九
+DESCRIPTION:公历：2027年10月9日 星期六\n藏历火羊年：八月
+ 闰初九\n藏历月名：具贤月\n农历丁未年：九月初十\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271010@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年10月10日 星期日\n藏历火羊年：八月
+ 初十\n藏历月名：具贤月\n农历丁未年：九月十一\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271011@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:十一
+DESCRIPTION:公历：2027年10月11日 星期一\n藏历火羊年：八月
+ 十一\n藏历月名：具贤月\n农历丁未年：九月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271012@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:十二
+DESCRIPTION:公历：2027年10月12日 星期二\n藏历火羊年：八月
+ 十二\n藏历月名：具贤月\n农历丁未年：九月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271013@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:十三
+DESCRIPTION:公历：2027年10月13日 星期三\n藏历火羊年：八月
+ 十三\n藏历月名：具贤月\n农历丁未年：九月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271014@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:十四
+DESCRIPTION:公历：2027年10月14日 星期四\n藏历火羊年：八月
+ 十四\n藏历月名：具贤月\n农历丁未年：九月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271015@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年10月15日 星期五\n藏历火羊年：八月
+ 十五\n藏历月名：具贤月\n农历丁未年：九月十六\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271016@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:十六
+DESCRIPTION:公历：2027年10月16日 星期六\n藏历火羊年：八月
+ 十六\n藏历月名：具贤月\n农历丁未年：九月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271017@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:十七
+DESCRIPTION:公历：2027年10月17日 星期日\n藏历火羊年：八月
+ 十七\n藏历月名：具贤月\n农历丁未年：九月十八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271018@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:十八
+DESCRIPTION:公历：2027年10月18日 星期一\n藏历火羊年：八月
+ 十八\n藏历月名：具贤月\n农历丁未年：九月十九\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271019@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:十九
+DESCRIPTION:公历：2027年10月19日 星期二\n藏历火羊年：八月
+ 十九\n藏历月名：具贤月\n农历丁未年：九月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271020@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:二十
+DESCRIPTION:公历：2027年10月20日 星期三\n藏历火羊年：八月
+ 二十\n藏历月名：具贤月\n农历丁未年：九月廿一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271021@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:廿一
+DESCRIPTION:公历：2027年10月21日 星期四\n藏历火羊年：八月
+ 廿一\n藏历月名：具贤月\n农历丁未年：九月廿二\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271022@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:廿二
+DESCRIPTION:公历：2027年10月22日 星期五\n藏历火羊年：八月
+ 廿二\n藏历月名：具贤月\n农历丁未年：九月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271023@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:廿三
+DESCRIPTION:公历：2027年10月23日 星期六\n藏历火羊年：八月
+ 廿三\n藏历月名：具贤月\n农历丁未年：九月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271024@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:廿五 嘎瓦上师诞辰 空行母荟供日
+DESCRIPTION:公历：2027年10月24日 星期日\n藏历火羊年：八月
+ 廿五\n藏历月名：具贤月\n农历丁未年：九月廿五\n事项
+ ：\n空行母荟供日\n嘎瓦上师诞辰\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271025@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:廿六
+DESCRIPTION:公历：2027年10月25日 星期一\n藏历火羊年：八月
+ 廿六\n藏历月名：具贤月\n农历丁未年：九月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271026@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:廿七
+DESCRIPTION:公历：2027年10月26日 星期二\n藏历火羊年：八月
+ 廿七\n藏历月名：具贤月\n农历丁未年：九月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271027@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:廿八
+DESCRIPTION:公历：2027年10月27日 星期三\n藏历火羊年：八月
+ 廿八\n藏历月名：具贤月\n农历丁未年：九月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271028@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:廿九
+DESCRIPTION:公历：2027年10月28日 星期四\n藏历火羊年：八月
+ 廿九\n藏历月名：具贤月\n农历丁未年：九月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271029@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年10月29日 星期五\n藏历火羊年：八月
+ 三十\n藏历月名：具贤月\n农历丁未年：十月初一\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271030@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:初一
+DESCRIPTION:公历：2027年10月30日 星期六\n藏历火羊年：九月
+ 初一\n藏历月名：天降月\n农历丁未年：十月初二\n事项
+ ：\n禅定胜王佛节日\n作何善恶成百倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271031@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:初二
+DESCRIPTION:公历：2027年10月31日 星期日\n藏历火羊年：九月
+ 初二\n藏历月名：天降月\n农历丁未年：十月初三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271101@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:初三
+DESCRIPTION:公历：2027年11月1日 星期一\n藏历火羊年：九月
+ 初三\n藏历月名：天降月\n农历丁未年：十月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271102@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:初四
+DESCRIPTION:公历：2027年11月2日 星期二\n藏历火羊年：九月
+ 初四\n藏历月名：天降月\n农历丁未年：十月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271103@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:初五
+DESCRIPTION:公历：2027年11月3日 星期三\n藏历火羊年：九月
+ 初五\n藏历月名：天降月\n农历丁未年：十月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271104@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:初六
+DESCRIPTION:公历：2027年11月4日 星期四\n藏历火羊年：九月
+ 初六\n藏历月名：天降月\n农历丁未年：十月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271105@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:初七
+DESCRIPTION:公历：2027年11月5日 星期五\n藏历火羊年：九月
+ 初七\n藏历月名：天降月\n农历丁未年：十月初八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271106@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年11月6日 星期六\n藏历火羊年：九月
+ 初八\n藏历月名：天降月\n农历丁未年：十月初九\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271107@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:初九
+DESCRIPTION:公历：2027年11月7日 星期日\n藏历火羊年：九月
+ 初九\n藏历月名：天降月\n农历丁未年：十月初十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271108@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年11月8日 星期一\n藏历火羊年：九月
+ 初十\n藏历月名：天降月\n农历丁未年：十月十一\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271109@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:十一
+DESCRIPTION:公历：2027年11月9日 星期二\n藏历火羊年：九月
+ 十一\n藏历月名：天降月\n农历丁未年：十月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271110@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:十二
+DESCRIPTION:公历：2027年11月10日 星期三\n藏历火羊年：九月
+ 十二\n藏历月名：天降月\n农历丁未年：十月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271111@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:十三
+DESCRIPTION:公历：2027年11月11日 星期四\n藏历火羊年：九月
+ 十三\n藏历月名：天降月\n农历丁未年：十月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271112@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:十四
+DESCRIPTION:公历：2027年11月12日 星期五\n藏历火羊年：九月
+ 十四\n藏历月名：天降月\n农历丁未年：十月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271113@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:闰十四
+DESCRIPTION:公历：2027年11月13日 星期六\n藏历火羊年：九月
+ 闰十四\n藏历月名：天降月\n农历丁未年：十月十六\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271114@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:十五 极乐法会 🐟
+DESCRIPTION:公历：2027年11月14日 星期日\n藏历火羊年：九月
+ 十五\n藏历月名：天降月\n农历丁未年：十月十七\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n极乐法会\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271115@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:十七 极乐法会
+DESCRIPTION:公历：2027年11月15日 星期一\n藏历火羊年：九月
+ 十七\n藏历月名：天降月\n农历丁未年：十月十八\n事项
+ ：\n十斋日\n极乐法会\n来源：2027日历月历藏历-禁私印销
+ 售.pdf（算法生成，固定法会与节日规则已整理，年度择
+ 日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271116@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:十八 极乐法会
+DESCRIPTION:公历：2027年11月16日 星期二\n藏历火羊年：九月
+ 十八\n藏历月名：天降月\n农历丁未年：十月十九\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n极乐法会\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271117@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:十九 极乐法会
+DESCRIPTION:公历：2027年11月17日 星期三\n藏历火羊年：九月
+ 十九\n藏历月名：天降月\n农历丁未年：十月二十\n事项
+ ：\n极乐法会\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271118@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:二十 极乐法会
+DESCRIPTION:公历：2027年11月18日 星期四\n藏历火羊年：九月
+ 二十\n藏历月名：天降月\n农历丁未年：十月廿一\n事项
+ ：\n极乐法会\n来源：2027日历月历藏历-禁私印销售.pdf（
+ 算法生成，固定法会与节日规则已整理，年度择日文字
+ 待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271119@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:廿一 极乐法会
+DESCRIPTION:公历：2027年11月19日 星期五\n藏历火羊年：九月
+ 廿一\n藏历月名：天降月\n农历丁未年：十月廿二\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n极乐法会\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271120@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:廿二 极乐法会
+DESCRIPTION:公历：2027年11月20日 星期六\n藏历火羊年：九月
+ 廿二\n藏历月名：天降月\n农历丁未年：十月廿三\n事项
+ ：\n十斋日\n极乐法会\n来源：2027日历月历藏历-禁私印销
+ 售.pdf（算法生成，固定法会与节日规则已整理，年度择
+ 日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271121@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:廿三
+DESCRIPTION:公历：2027年11月21日 星期日\n藏历火羊年：九月
+ 廿三\n藏历月名：天降月\n农历丁未年：十月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271122@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:廿四
+DESCRIPTION:公历：2027年11月22日 星期一\n藏历火羊年：九月
+ 廿四\n藏历月名：天降月\n农历丁未年：十月廿五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271123@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年11月23日 星期二\n藏历火羊年：九月
+ 廿五\n藏历月名：天降月\n农历丁未年：十月廿六\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271124@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:廿六
+DESCRIPTION:公历：2027年11月24日 星期三\n藏历火羊年：九月
+ 廿六\n藏历月名：天降月\n农历丁未年：十月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271125@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:廿七
+DESCRIPTION:公历：2027年11月25日 星期四\n藏历火羊年：九月
+ 廿七\n藏历月名：天降月\n农历丁未年：十月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271126@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:廿八
+DESCRIPTION:公历：2027年11月26日 星期五\n藏历火羊年：九月
+ 廿八\n藏历月名：天降月\n农历丁未年：十月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271127@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年11月27日 星期六\n藏历火羊年：九月
+ 三十\n藏历月名：天降月\n农历丁未年：十月三十\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271128@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:初一
+DESCRIPTION:公历：2027年11月28日 星期日\n藏历火羊年：十月
+ 初一\n藏历月名：持众月\n农历丁未年：冬月初一\n事项
+ ：\n禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：202
+ 7日历月历藏历-禁私印销售.pdf（算法生成，固定法会与
+ 节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271129@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:初二
+DESCRIPTION:公历：2027年11月29日 星期一\n藏历火羊年：十月
+ 初二\n藏历月名：持众月\n农历丁未年：冬月初二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271130@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:闰初二
+DESCRIPTION:公历：2027年11月30日 星期二\n藏历火羊年：十月
+ 闰初二\n藏历月名：持众月\n农历丁未年：冬月初三\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271201@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:初三
+DESCRIPTION:公历：2027年12月1日 星期三\n藏历火羊年：十月
+ 初三\n藏历月名：持众月\n农历丁未年：冬月初四\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271202@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:初四
+DESCRIPTION:公历：2027年12月2日 星期四\n藏历火羊年：十月
+ 初四\n藏历月名：持众月\n农历丁未年：冬月初五\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271203@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:初五
+DESCRIPTION:公历：2027年12月3日 星期五\n藏历火羊年：十月
+ 初五\n藏历月名：持众月\n农历丁未年：冬月初六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271204@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:初六
+DESCRIPTION:公历：2027年12月4日 星期六\n藏历火羊年：十月
+ 初六\n藏历月名：持众月\n农历丁未年：冬月初七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271205@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:初七
+DESCRIPTION:公历：2027年12月5日 星期日\n藏历火羊年：十月
+ 初七\n藏历月名：持众月\n农历丁未年：冬月初八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271206@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:初八 🐟
+DESCRIPTION:公历：2027年12月6日 星期一\n藏历火羊年：十月
+ 初八\n藏历月名：持众月\n农历丁未年：冬月初九\n事项
+ ：\n药师佛节日\n作何善恶成千倍\n来源：2027日历月历藏
+ 历-禁私印销售.pdf（算法生成，固定法会与节日规则已整
+ 理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271207@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:初九
+DESCRIPTION:公历：2027年12月7日 星期二\n藏历火羊年：十月
+ 初九\n藏历月名：持众月\n农历丁未年：冬月初十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271208@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:初十 莲师荟供日
+DESCRIPTION:公历：2027年12月8日 星期三\n藏历火羊年：十月
+ 初十\n藏历月名：持众月\n农历丁未年：冬月十一\n事项
+ ：\n莲师荟供日\n作何善恶成十万倍\n来源：2027日历月历
+ 藏历-禁私印销售.pdf（算法生成，固定法会与节日规则已
+ 整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271209@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:十一
+DESCRIPTION:公历：2027年12月9日 星期四\n藏历火羊年：十月
+ 十一\n藏历月名：持众月\n农历丁未年：冬月十二\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271210@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:十二
+DESCRIPTION:公历：2027年12月10日 星期五\n藏历火羊年：十月
+ 十二\n藏历月名：持众月\n农历丁未年：冬月十三\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271211@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:十三
+DESCRIPTION:公历：2027年12月11日 星期六\n藏历火羊年：十月
+ 十三\n藏历月名：持众月\n农历丁未年：冬月十四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271212@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:十四
+DESCRIPTION:公历：2027年12月12日 星期日\n藏历火羊年：十月
+ 十四\n藏历月名：持众月\n农历丁未年：冬月十五\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271213@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:十五 🐟
+DESCRIPTION:公历：2027年12月13日 星期一\n藏历火羊年：十月
+ 十五\n藏历月名：持众月\n农历丁未年：冬月十六\n事项
+ ：\n阿弥陀佛节日\n作何善恶成百万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271214@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:十六
+DESCRIPTION:公历：2027年12月14日 星期二\n藏历火羊年：十月
+ 十六\n藏历月名：持众月\n农历丁未年：冬月十七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271215@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:十七
+DESCRIPTION:公历：2027年12月15日 星期三\n藏历火羊年：十月
+ 十七\n藏历月名：持众月\n农历丁未年：冬月十八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271216@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:十八
+DESCRIPTION:公历：2027年12月16日 星期四\n藏历火羊年：十月
+ 十八\n藏历月名：持众月\n农历丁未年：冬月十九\n事项
+ ：\n观音菩萨节日\n作何善恶成千万倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271217@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:十九
+DESCRIPTION:公历：2027年12月17日 星期五\n藏历火羊年：十月
+ 十九\n藏历月名：持众月\n农历丁未年：冬月二十\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271218@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:二十
+DESCRIPTION:公历：2027年12月18日 星期六\n藏历火羊年：十月
+ 二十\n藏历月名：持众月\n农历丁未年：冬月廿一\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271219@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:廿一
+DESCRIPTION:公历：2027年12月19日 星期日\n藏历火羊年：十月
+ 廿一\n藏历月名：持众月\n农历丁未年：冬月廿二\n事项
+ ：\n地藏王菩萨节日\n作何善恶成亿倍\n来源：2027日历月
+ 历藏历-禁私印销售.pdf（算法生成，固定法会与节日规则
+ 已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271220@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:廿三
+DESCRIPTION:公历：2027年12月20日 星期一\n藏历火羊年：十月
+ 廿三\n藏历月名：持众月\n农历丁未年：冬月廿三\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271221@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:廿四
+DESCRIPTION:公历：2027年12月21日 星期二\n藏历火羊年：十月
+ 廿四\n藏历月名：持众月\n农历丁未年：冬月廿四\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271222@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:廿五 空行母荟供日
+DESCRIPTION:公历：2027年12月22日 星期三\n藏历火羊年：十月
+ 廿五\n藏历月名：持众月\n农历丁未年：冬月廿五\n事项
+ ：\n空行母荟供日\n来源：2027日历月历藏历-禁私印销售.p
+ df（算法生成，固定法会与节日规则已整理，年度择日文
+ 字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271223@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:廿六
+DESCRIPTION:公历：2027年12月23日 星期四\n藏历火羊年：十月
+ 廿六\n藏历月名：持众月\n农历丁未年：冬月廿六\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271224@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:廿七
+DESCRIPTION:公历：2027年12月24日 星期五\n藏历火羊年：十月
+ 廿七\n藏历月名：持众月\n农历丁未年：冬月廿七\n来源
+ ：2027日历月历藏历-禁私印销售.pdf（算法生成，固定法
+ 会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271225@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:廿八
+DESCRIPTION:公历：2027年12月25日 星期六\n藏历火羊年：十月
+ 廿八\n藏历月名：持众月\n农历丁未年：冬月廿八\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271226@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:廿九
+DESCRIPTION:公历：2027年12月26日 星期日\n藏历火羊年：十月
+ 廿九\n藏历月名：持众月\n农历丁未年：冬月廿九\n事项
+ ：\n十斋日\n来源：2027日历月历藏历-禁私印销售.pdf（算
+ 法生成，固定法会与节日规则已整理，年度择日文字待
+ 校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271227@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:三十 🐟
+DESCRIPTION:公历：2027年12月27日 星期一\n藏历火羊年：十月
+ 三十\n藏历月名：持众月\n农历丁未年：冬月三十\n事项
+ ：\n释迦牟尼佛节日\n作何善恶成九亿倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271228@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:初一
+DESCRIPTION:公历：2027年12月28日 星期二\n藏历火羊年：十一
+ 月初一\n藏历月名：庄严月\n农历丁未年：腊月初一\n事
+ 项：\n禅定胜王佛节日\n作何善恶成百倍\n十斋日\n来源：
+ 2027日历月历藏历-禁私印销售.pdf（算法生成，固定法会
+ 与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271229@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:初二
+DESCRIPTION:公历：2027年12月29日 星期三\n藏历火羊年：十一
+ 月初二\n藏历月名：庄严月\n农历丁未年：腊月初二\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271230@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:初三
+DESCRIPTION:公历：2027年12月30日 星期四\n藏历火羊年：十一
+ 月初三\n藏历月名：庄严月\n农历丁未年：腊月初三\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tibetan-2027-fish-20271231@tibetan-calendar.local
+DTSTAMP:20261211T135101Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:初四
+DESCRIPTION:公历：2027年12月31日 星期五\n藏历火羊年：十一
+ 月初四\n藏历月名：庄严月\n农历丁未年：腊月初四\n来
+ 源：2027日历月历藏历-禁私印销售.pdf（算法生成，固定
+ 法会与节日规则已整理，年度择日文字待校对）
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

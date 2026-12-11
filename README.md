@@ -97,3 +97,19 @@ https://haihuarao.github.io/tibetan-calendar-2026/harmony.html
 ```
 
 日历名称为 `2026 藏历火马年_v2_HarmonyOS`。HarmonyOS 的设备日历是否直接支持 URL 订阅取决于版本；如果没有“订阅日历/通过网址添加”入口，可使用支持 ICS URL 的第三方日历应用，或先在 Google Calendar 网页版添加后同步查看。
+
+## 2027 iOS 订阅
+
+2027 年 iOS 版使用独立文件和新地址：
+
+```text
+https://haihuarao.github.io/tibetan-calendar-2026/calendar-2027-fish.ics
+```
+
+页面：
+
+```text
+https://haihuarao.github.io/tibetan-calendar-2026/2027.html
+```
+
+日历名称：`2027 藏历火羊年_v2`。该版本基于 Phugpa 藏历算法和农历转换生成，固定法会、荟供日和 🐟 规则已应用；年度择日文字待 2027 PDF 逐项校对。

@@ -117,90 +117,24 @@ def summary_for(entry: dict, fish: bool = False, entries: list[dict] | None = No
         parts.append("🐟")
     return " ".join(parts)
 
-def description_for(entry: dict) -> str:
+def description_for(entry: dict, payload: dict) -> str:
     date = dt.date.fromisoformat(entry["date"])
+    tib_year = entry.get("tibetan", {}).get("year_name", payload.get("tibetan_year_name", "火马年"))
+    lunar_year = entry.get("lunar", {}).get("year_name", payload.get("lunar_year_name", "丙午年"))
+    if not tib_year.endswith("年"):
+        tib_year += "年"
+    if not lunar_year.endswith("年"):
+        lunar_year += "年"
     lines = [
         f"公历：{date.year}年{date.month}月{date.day}日 星期{WEEKDAYS[date.weekday()]}",
-        f"藏历火马年：{entry['tibetan']['display']}",
+        f"藏历{tib_year}：{entry['tibetan']['display']}",
         f"藏历月名：{entry['tibetan']['month_name']}",
-        f"农历丙午年：{entry['lunar']['display']}",
+        f"农历{lunar_year}：{entry['lunar']['display']}",
     ]
     if entry["tibetan"].get("previous_day_skipped"):
         lines.append("藏历备注：前一日为缺日")
     if entry["notes"]:
         lines.append("事项：")
         lines.extend(entry["notes"])
-    lines.append("来源：2026（农历）藏历火马年月历.pdf")
+    lines.append(f"来源：{payload.get('source', '2026（农历）藏历火马年月历.pdf')}")
     return "\n".join(lines)
-
-
-def build_calendar(data_path: Path, output_path: Path, *, fish: bool = False, calendar_name: str | None = None, uid_prefix: str | None = None, calendar_description: str | None = None) -> None:
-    payload = json.loads(data_path.read_text(encoding="utf-8"))
-    entries = payload["entries"]
-    if len(entries) != 365:
-        raise ValueError(f"Expected 365 entries, got {len(entries)}")
-
-    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    calendar_name = calendar_name or ("2026 藏历火马年_v2" if fish else "2026 藏历火马年")
-    uid_prefix = uid_prefix or ("tibetan-2026-fish" if fish else "tibetan-2026")
-    calendar_description = calendar_description or (
-        "2026 藏历火马年（萨嘎月整月及每月藏历初八、十五、三十标记 🐟，详情保留第一版信息）"
-        if fish
-        else payload["title"] + "（公历、农历、藏历对照，来源为用户提供的月历 PDF）"
-    )
-    lines = [
-        "BEGIN:VCALENDAR",
-        "VERSION:2.0",
-        "PRODID:-//M.R Bao//2026 Tibetan Calendar//CN",
-        "CALSCALE:GREGORIAN",
-        "METHOD:PUBLISH",
-        f"X-WR-CALNAME:{ics_escape(calendar_name)}",
-        f"X-WR-CALDESC:{ics_escape(calendar_description)}",
-        "X-WR-TIMEZONE:Asia/Shanghai",
-        "X-PUBLISHED-TTL:PT1H",
-        "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
-        "X-APPLE-CALENDAR-COLOR:#C24B2A",
-    ]
-
-    for entry in entries:
-        start = dt.date.fromisoformat(entry["date"])
-        end = start + dt.timedelta(days=1)
-        uid = f"{uid_prefix}-{start:%Y%m%d}@tibetan-calendar.local"
-        event_lines = [
-            "BEGIN:VEVENT",
-            f"UID:{uid}",
-            f"DTSTAMP:{stamp}",
-            f"DTSTART;VALUE=DATE:{start:%Y%m%d}",
-            f"DTEND;VALUE=DATE:{end:%Y%m%d}",
-            f"SUMMARY:{ics_escape(summary_for(entry, fish=fish, entries=entries))}",
-            f"DESCRIPTION:{ics_escape(description_for(entry))}",
-            "TRANSP:TRANSPARENT",
-            "SEQUENCE:0",
-            "END:VEVENT",
-        ]
-        lines.extend(event_lines)
-
-    lines.append("END:VCALENDAR")
-    output = "\r\n".join(
-        folded
-        for line in lines
-        for folded in fold_line(line)
-    ) + "\r\n"
-    output_path.write_bytes(output.encode("utf-8"))
-    print(f"Wrote {len(entries)} all-day events to {output_path}")
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--data", type=Path, default=DEFAULT_DATA)
-    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
-    parser.add_argument("--fish", action="store_true", help="Add 🐟 markers for Sagadawa month and Tibetan days 8, 15, and 30")
-    parser.add_argument("--calendar-name")
-    parser.add_argument("--uid-prefix")
-    parser.add_argument("--calendar-description")
-    args = parser.parse_args()
-    build_calendar(args.data, args.output, fish=args.fish, calendar_name=args.calendar_name, uid_prefix=args.uid_prefix, calendar_description=args.calendar_description)
-
-
-if __name__ == "__main__":
-    main()
